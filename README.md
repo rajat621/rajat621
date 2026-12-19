@@ -2,16 +2,16 @@
 
 **MCA, RV College of Engineering (2026) · Data Science & Analytics · Applied AI**
 
-Based in Bengaluru, India | Open to entry-level, full-time roles in Data Analysis, Data Science, Business Intelligence and AI/ML. [Connect with me on LinkedIn](https://www.linkedin.com/in/rajat-raj9470).
+Based in Bengaluru, India | Open to entry-level full-time Data Analyst, Data Scientist, BI Analyst and AI/ML roles.
 
-I enjoy turning raw data into useful insights and building practical machine learning and AI solutions. My academic projects and visual computing internship have given me hands-on experience in data cleaning, exploratory analysis, predictive modelling, computer vision and NLP.
+I enjoy turning raw data into useful insights and building practical ML and AI solutions. My academic projects and visual computing internship involved data cleaning, exploratory analysis, predictive modelling, computer vision and NLP.
 
 ## Technical skills
 
 | Area | Tools and concepts |
 |---|---|
 | Data analysis & BI | Python, SQL, Pandas, NumPy, EDA, data cleaning, Power BI, Tableau |
-| Machine learning | scikit-learn, Random Forest, classification, model evaluation |
+| Machine learning | scikit-learn, Random Forest, feature engineering, classification, model evaluation |
 | Deep learning & GenAI | PyTorch, CNNs, image segmentation, Whisper, Hugging Face Transformers, LoRA, Stable Diffusion XL, RAG |
 | Engineering | Git, REST APIs, Docker, Python scripting, testing |
 
@@ -19,21 +19,21 @@ I enjoy turning raw data into useful insights and building practical machine lea
 
 | Project | What it demonstrates |
 |---|---|
-| [GroundCheck](https://github.com/rajat621/GroundCheck-) | A deterministic Python tool for checking claim-level grounding in AI answers using reference policies, evidence retrieval, verdicts, CLI examples and tests. |
-| [Jarvis AI Assistant](https://github.com/rajat621/Jarvis) | Retrieval-augmented assistant demo with a self-hosted LLaMA-style model, Pinecone vector retrieval, Streamlit and Docker. |
-| [Multilingual Text-to-Image Generator](https://github.com/rajat621/Multilingual-Text-to-Image-Generator) | Multilingual prompt translation with NLLB-200, Stable Diffusion XL image generation and an interactive Gradio interface. |
-| [Real-Time Face Detection](https://github.com/rajat621/Real-Time-Face-Detection) | Containerized computer vision application for webcam-based face detection, streaming and structured detection data using MediaPipe and Docker. |
-| [Fake Ad Detector](https://github.com/rajat621/Fake_Ad_Detector) | Browser extension exploring LLM-based identification of potentially misleading ads and fact-check source integration. |
-| [AI Game Referee Chatbot](https://github.com/rajat621/Ai-Game-Referee-Chatbot) | Python CLI exploring rule-based decision logic, structured state management and optional generative AI responses. |
+| [Healthcare Test Result Classification](https://github.com/rajat621/Healthcare-Test-Result-Classification) | Healthcare EDA, preprocessing, Random Forest classification, leakage-aware train/test splitting and model evaluation. Includes a synthetic-data smoke check. |
+| [Hybrid CNN + A* Medical Segmentation](https://github.com/rajat621/Hybrid-CNN-AStar-Medical-Segmentation) | PyTorch-based medical image segmentation experiments, including CHAOS MRI, OCT and hybrid CNN/A* exploration. |
+| [Video & Lecture Summarization](https://github.com/rajat621/Video-Lecture-Summarization) | Internship experiments using FFmpeg, Whisper speech recognition, TinyLlama and LoRA-based summarization. |
+| [GroundCheck](https://github.com/rajat621/GroundCheck-) | Deterministic Python claim-grounding checker with evidence retrieval, verdicts, CLI examples and tests. |
+| [Multilingual Text-to-Image Generator](https://github.com/rajat621/Multilingual-Text-to-Image-Generator) | Multilingual prompt translation with NLLB-200, Stable Diffusion XL, GFPGAN and Gradio. |
+| [Jarvis AI Assistant](https://github.com/rajat621/Jarvis) | Retrieval-augmented assistant demo with a self-hosted LLaMA-style model, Pinecone, Streamlit and Docker. |
 
-## Academic project areas
+The academic notebooks are sanitized for public sharing. Datasets and private model artifacts are not included; individual READMEs explain setup and limitations.
 
-- Cardiovascular disease risk prediction: exploratory data analysis and Random Forest classification.
-- Medical image segmentation: CNN-based segmentation using PyTorch.
-- [Video & lecture summarization](https://github.com/rajat621/Video-Lecture-Summarization): project documentation for a Whisper-based pipeline in Google Colab; academic work also involved language models and parameter-efficient fine-tuning.
+## Additional projects
+
+- [Real-Time Face Detection](https://github.com/rajat621/Real-Time-Face-Detection) — MediaPipe, streaming and Docker.
+- [Fake Ad Detector](https://github.com/rajat621/Fake_Ad_Detector) — browser extension exploring LLM-assisted ad analysis.
+- [AI Game Referee Chatbot](https://github.com/rajat621/Ai-Game-Referee-Chatbot) — Python CLI, structured state and rule-based logic.
 
 ## Let's connect
 
-I'm particularly interested in opportunities where I can work with data, build reliable models, communicate findings and learn from experienced teams.
-
-[LinkedIn](https://www.linkedin.com/in/rajat-raj9470) · [Public repositories](https://github.com/rajat621?tab=repositories)
+I'm interested in opportunities involving data analysis, predictive modelling, BI and applied AI. [Connect with me on LinkedIn](https://www.linkedin.com/in/rajat-raj9470).
