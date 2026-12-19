@@ -10,8 +10,8 @@ I enjoy turning raw data into useful insights and building practical ML and AI s
 
 | Area | Tools and concepts |
 |---|---|
-| Data analysis & BI | Python, SQL, Pandas, NumPy, EDA, data cleaning, Power BI, Tableau |
-| Machine learning | scikit-learn, Random Forest, feature engineering, classification, model evaluation |
+| Data analysis & BI | Python, SQL, PostgreSQL, Pandas, NumPy, EDA, data cleaning, Plotly, Streamlit, Power BI, Tableau |
+| Machine learning | scikit-learn, Random Forest, K-Means, XGBoost, feature engineering, classification, forecasting, model evaluation |
 | Deep learning & GenAI | PyTorch, CNNs, image segmentation, Whisper, Hugging Face Transformers, LoRA, Stable Diffusion XL, RAG |
 | Engineering | Git, REST APIs, Docker, Python scripting, testing |
 
@@ -19,6 +19,7 @@ I enjoy turning raw data into useful insights and building practical ML and AI s
 
 | Project | What it demonstrates |
 |---|---|
+| [Retail Intelligence BI Platform](https://github.com/rajat621/Retail-Intelligence-BI-Platform) | End-to-end retail analytics on synthetic data: Python ETL, advanced PostgreSQL queries, Streamlit dashboards, RFM segmentation, XGBoost sales forecasting, profit modelling and FastAPI. Includes offline tests. |
 | [Healthcare Test Result Classification](https://github.com/rajat621/Healthcare-Test-Result-Classification) | Healthcare EDA, preprocessing, Random Forest classification, leakage-aware train/test splitting and model evaluation. Includes a synthetic-data smoke check. |
 | [Hybrid CNN + A* Medical Segmentation](https://github.com/rajat621/Hybrid-CNN-AStar-Medical-Segmentation) | PyTorch-based medical image segmentation experiments, including CHAOS MRI, OCT and hybrid CNN/A* exploration. |
 | [Video & Lecture Summarization](https://github.com/rajat621/Video-Lecture-Summarization) | Internship experiments using FFmpeg, Whisper speech recognition, TinyLlama and LoRA-based summarization. |
